@@ -2,7 +2,7 @@
 
 # Chistiq
 
-## Intelligence infrastructure company behind RapidKit and Workspai
+## Intelligence infrastructure company behind Workspai and RapidKit.
 
 We build developer tools for software architecture, AI coding agents, multi-project
 workspaces, and Python application engineering. Our products help developers,
@@ -12,7 +12,7 @@ software context.
 [Chistiq](https://chistiq.com) · [RapidKit](https://www.getrapidkit.com) · [Workspai](https://www.workspai.com) · [Workspace Intelligence guides](https://www.workspai.dev)
 
 [![Workspai on npm](https://img.shields.io/npm/v/workspai?style=flat-square&label=Workspai%20CLI&color=cb3837)](https://www.npmjs.com/package/workspai)
-[![Workspai for VS Code](https://img.shields.io/visual-studio-marketplace/v/rapidkit.rapidkit-vscode?style=flat-square&label=VS%20Code&color=007acc)](https://marketplace.visualstudio.com/items?itemName=rapidkit.rapidkit-vscode)
+[![Workspai for VS Code v0.52.0](https://img.shields.io/badge/VS%20Code-v0.52.0-007acc?style=flat-square&logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=rapidkit.rapidkit-vscode)
 [![RapidKit Core on PyPI](https://img.shields.io/pypi/v/rapidkit-core?style=flat-square&label=RapidKit%20Core&color=3776ab)](https://pypi.org/project/rapidkit-core/)
 
 </div>
